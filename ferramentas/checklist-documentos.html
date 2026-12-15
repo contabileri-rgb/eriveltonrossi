@@ -44,7 +44,7 @@
   <div class="bol-hero-inner">
     <p class="secao-titulo">Ferramenta gratuita · Documentos</p>
     <h1>Checklist de <em>documentos</em></h1>
-    <p class="lead">Escolha o tipo de pedido, marque o que você já separou e veja o que ainda falta. Dá para imprimir ou enviar a lista pelo WhatsApp.</p>
+    <p class="lead">Escolha o tipo de pedido, marque o que você já separou e veja o que ainda falta. Você pode imprimir a lista para uso pessoal.</p>
     <p class="atualizado">Atualizado em 02/11/2026</p>
   </div>
 </section>
@@ -56,7 +56,7 @@
     <div class="progresso" aria-hidden="true"><span id="barra"></span></div>
     <div id="itens"></div>
     <div class="acoes">
-      <button class="btn" type="button" id="enviar">Enviar o que falta pelo WhatsApp</button>
+      
       <button class="btn claro" type="button" onclick="window.print()">Imprimir lista</button>
       <button class="btn claro" type="button" id="limpar">Desmarcar tudo</button>
     </div>
@@ -100,21 +100,16 @@
     $('barra').style.width = (cs.length ? ok / cs.length * 100 : 0) + '%';
   }
   $('limpar').addEventListener('click', function () { $('itens').querySelectorAll('input').forEach(function (c) { c.checked = false; marc[c.dataset.id] = false; }); salvar(); conta(); });
-  $('enviar').addEventListener('click', function () {
-    var falta = [];
-    $('itens').querySelectorAll('input').forEach(function (c) { if (!c.checked) falta.push('- ' + c.parentNode.querySelector('span').firstChild.textContent); });
-    var txt = 'Olá, estou separando documentos para ' + L[atual][0] + '. ' + (falta.length ? 'Ainda faltam:\n' + falta.join('\n') : 'Já separei todos os itens da lista.');
-    window.open('https://wa.me/5549991242014?text=' + encodeURIComponent(txt), '_blank', 'noopener');
-  });
+
   render();
 })();
 </script>
 
   <section class="cta">
-    <h2>Contato e agendamento</h2>
-    <p>Consultas com agendamento prévio, em ambiente virtual, para segurados do INSS e suas famílias de Herval d'Oeste, Joaçaba, Campos Novos e região.</p>
+    <h2>Continue sua leitura</h2>
+    <p>Este conteúdo tem finalidade exclusivamente educativa e informativa. Não constitui consultoria, assessoria ou prestação de serviços advocatícios.</p>
     <div class="hero-acoes">
-      <a class="btn-primario" href="https://wa.me/5549991242014?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida" target="_blank" rel="noopener">Conversar pelo WhatsApp</a>
+      
       <a class="btn-secundario" href="../boletins/">Ler o boletim semanal</a>
     </div>
   </section>
