@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checklist de documentos: IRPF e ITR | Erivelton Rossi</title>
+  <meta name="description" content="Lista interativa de documentos para a declaração de IRPF, inclusive do produtor rural, e do ITR. Marque o que já tem e imprima.">
+  <meta name="author" content="Erivelton Rossi">
+  <link rel="canonical" href="https://www.eriveltonrossi.com.br/ferramentas/checklist-documentos.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Erivelton Rossi">
+  <meta property="og:title" content="Checklist de documentos: IRPF e ITR | Erivelton Rossi">
+  <meta property="og:description" content="Lista interativa de documentos para a declaração de IRPF, inclusive do produtor rural, e do ITR. Marque o que já tem e imprima.">
+  <meta property="og:url" content="https://www.eriveltonrossi.com.br/ferramentas/checklist-documentos.html">
+  <meta property="og:image" content="https://www.eriveltonrossi.com.br/assets/og-erivelton.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0f3329">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../boletins/boletim.css">
+  <link rel="stylesheet" href="../assets/ferramentas.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Checklist de documentos para IRPF e ITR", "url": "https://www.eriveltonrossi.com.br/ferramentas/checklist-documentos.html", "description": "Lista interativa de documentos para as declarações de IRPF e ITR.", "applicationCategory": "UtilityApplication", "operatingSystem": "Navegador", "inLanguage": "pt-BR", "isAccessibleForFree": true, "author": {"@type": "Person", "name": "Erivelton Rossi", "url": "https://www.eriveltonrossi.com.br/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://www.eriveltonrossi.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Ferramentas", "item": "https://www.eriveltonrossi.com.br/ferramentas/"}, {"@type": "ListItem", "position": 3, "name": "Checklist de documentos", "item": "https://www.eriveltonrossi.com.br/ferramentas/checklist-documentos.html"}]}</script>
+</head>
+<body>
+
+<header>
+  <div class="topo">
+    <a class="logo-nome" href="../">Erivelton Rossi</a>
+    <div class="logo-sub">Contador &nbsp;·&nbsp; CRC/SC ativo &nbsp;·&nbsp; Herval d'Oeste / SC</div>
+    <nav>
+      <a href="../">Início</a>
+      <a href="../guias/">Guias</a>
+      <a href="../ferramentas/" class="ativo">Ferramentas</a>
+      <a href="../boletins/">Boletins</a>
+      <a href="../#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<section class="bol-hero">
+  <div class="bol-hero-inner">
+    <p class="secao-titulo">Ferramenta gratuita · Documentos</p>
+    <h1>Checklist de <em>documentos</em></h1>
+    <p class="lead">Escolha o tipo de pedido, marque o que você já separou e veja o que ainda falta. Dá para imprimir ou enviar a lista pelo WhatsApp.</p>
+    <p class="atualizado">Atualizado em 02/11/2026</p>
+  </div>
+</section>
+
+<main class="bol-conteudo">
+  <div class="ferramenta">
+    <div class="abas" role="tablist" aria-label="Tipo de pedido" id="abas"></div>
+    <div class="det" id="contagem" style="font-size:17px;color:var(--texto-mid);"></div>
+    <div class="progresso" aria-hidden="true"><span id="barra"></span></div>
+    <div id="itens"></div>
+    <div class="acoes">
+      <button class="btn" type="button" id="enviar">Enviar o que falta pelo WhatsApp</button>
+      <button class="btn claro" type="button" onclick="window.print()">Imprimir lista</button>
+      <button class="btn claro" type="button" id="limpar">Desmarcar tudo</button>
+    </div>
+  </div>
+  <div class="guia">
+    <p>As marcações ficam salvas apenas neste aparelho. A lista é uma referência geral: a Receita Federal pode pedir outros documentos conforme o caso. Saiba mais no guia <a href="../guias/imposto-de-renda-produtor-rural.html">Imposto de Renda do produtor rural</a>.</p>
+  </div>
+
+<script>
+(function () {
+  var L = {"irpf": ["IRPF", [["Dados pessoais", [["CPF do titular, dependentes e alimentandos", ""], ["Recibo da última declaração entregue", ""], ["Dados bancários para restituição", ""]]], ["Rendimentos", [["Informes de rendimentos de empregadores, INSS e bancos", ""], ["Comprovantes de aluguéis recebidos e outras rendas", ""]]], ["Atividade rural", [["Notas fiscais de venda da produção (NF-e e notas de produtor)", ""], ["Notas e recibos de despesas de custeio e investimento", "Insumos, ração, combustível, manutenção, mão de obra"], ["Financiamentos rurais e respectivos pagamentos", ""], ["Relação de rebanho e estoques no início e no fim do ano", ""]]], ["Despesas, bens e dívidas", [["Recibos de despesas médicas e de educação", ""], ["Documentos de compra e venda de bens (imóveis, veículos, máquinas)", ""], ["Saldos de financiamentos e empréstimos em 31/12", ""]]]]], "itr": ["ITR", [["Imóvel", [["Matrícula atualizada ou escritura do imóvel", ""], ["CCIR (Certificado de Cadastro de Imóvel Rural)", ""], ["Número do imóvel na Receita (NIRF/CIB)", ""], ["Recibo de inscrição no CAR", ""]]], ["Áreas e uso", [["Área de reserva legal, preservação permanente e matas", "Áreas ambientais reduzem a área tributável"], ["Área plantada, de pastagem e quantidade de rebanho", "Usadas para calcular o grau de utilização"], ["Declaração do ano anterior e comprovantes de pagamento", ""]]]]]};
+  var $ = function (id) { return document.getElementById(id); };
+  var atual = 'irpf', marc = {};
+  try { marc = JSON.parse(localStorage.getItem('er-checklist') || '{}'); } catch (e) { marc = {}; }
+  function salvar() { try { localStorage.setItem('er-checklist', JSON.stringify(marc)); } catch (e) {} }
+  try { var h = location.hash.slice(1); if (L[h]) atual = h; } catch (e) {}
+  Object.keys(L).forEach(function (k) {
+    var b = document.createElement('button'); b.type = 'button'; b.setAttribute('role', 'tab'); b.dataset.k = k; b.textContent = L[k][0];
+    b.addEventListener('click', function () { atual = k; try { history.replaceState(null, '', '#' + k); } catch (e) {} render(); });
+    $('abas').appendChild(b);
+  });
+  function render() {
+    document.querySelectorAll('#abas button').forEach(function (b) { b.setAttribute('aria-selected', b.dataset.k === atual ? 'true' : 'false'); });
+    var html = '', i = 0;
+    L[atual][1].forEach(function (g) {
+      html += '<div class="grupo-doc"><h4>' + g[0] + '</h4>';
+      g[1].forEach(function (d) {
+        var id = atual + '-' + (i++);
+        html += '<label class="doc"><input type="checkbox" data-id="' + id + '"' + (marc[id] ? ' checked' : '') + '><span>' + d[0] + (d[1] ? '<small>' + d[1] + '</small>' : '') + '</span></label>';
+      });
+      html += '</div>';
+    });
+    $('itens').innerHTML = html;
+    $('itens').querySelectorAll('input').forEach(function (c) { c.addEventListener('change', function () { marc[c.dataset.id] = c.checked; salvar(); conta(); }); });
+    conta();
+  }
+  function conta() {
+    var cs = $('itens').querySelectorAll('input'), ok = 0;
+    cs.forEach(function (c) { if (c.checked) ok++; });
+    $('contagem').textContent = ok + ' de ' + cs.length + ' documentos separados';
+    $('barra').style.width = (cs.length ? ok / cs.length * 100 : 0) + '%';
+  }
+  $('limpar').addEventListener('click', function () { $('itens').querySelectorAll('input').forEach(function (c) { c.checked = false; marc[c.dataset.id] = false; }); salvar(); conta(); });
+  $('enviar').addEventListener('click', function () {
+    var falta = [];
+    $('itens').querySelectorAll('input').forEach(function (c) { if (!c.checked) falta.push('- ' + c.parentNode.querySelector('span').firstChild.textContent); });
+    var txt = 'Olá, estou separando documentos para ' + L[atual][0] + '. ' + (falta.length ? 'Ainda faltam:\n' + falta.join('\n') : 'Já separei todos os itens da lista.');
+    window.open('https://wa.me/5549991242014?text=' + encodeURIComponent(txt), '_blank', 'noopener');
+  });
+  render();
+})();
+</script>
+
+  <section class="cta">
+    <h2>Precisa declarar ou regularizar?</h2>
+    <p>Declaração de IRPF e ITR, inclusive para produtores rurais, com atendimento virtual e agendamento, em Herval d'Oeste, Joaçaba, Campos Novos e região.</p>
+    <div class="hero-acoes">
+      <a class="btn-primario" href="https://wa.me/5549991242014?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida" target="_blank" rel="noopener">Conversar pelo WhatsApp</a>
+      <a class="btn-secundario" href="../boletins/">Ler o boletim semanal</a>
+    </div>
+  </section>
+
+  <p class="aviso">Conteúdo e ferramentas de caráter exclusivamente informativo e educativo. Os resultados são estimativas e não substituem a análise individual do caso nem os cálculos oficiais do INSS ou da Receita Federal. O autor é contador com registro ativo no CRC/SC.</p>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <p>© 2026 Erivelton Rossi · Contador, CRC/SC ativo. Conteúdo protegido pela Lei 9.610/98.</p>
+    <div class="footer-links">
+      <a href="../">Início</a>
+      <a href="../guias/">Guias</a>
+      <a href="../ferramentas/">Ferramentas</a>
+      <a href="../boletins/">Boletins</a>
+      <a href="../politica.html">Privacidade</a>
+      <a href="../direitos.html">Direitos Autorais</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
